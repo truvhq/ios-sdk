@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/TruvSDK-Swift.h</key>
 		<data>
-		VqHyeU9Zb8o+ALfSbZiArQhjeZ4=
+		Vrj31vQEh5LJg8jIyTO4hRH50i0=
 		</data>
 		<key>Headers/TruvSDK.h</key>
 		<data>
@@ -14,51 +14,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		DybLjEtUz7aD3QjB9/A+NvcEIYY=
+		OafT2VohHSWpLS/iYZq4nb3wYnc=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		vMHb3VqZ1gc4L+jGwHSbngNsu4I=
+		Ona8T6xg1z5A9wcls03bTYT962w=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		GXucW9zjABvmydwfNp5YpgceIJo=
+		m/p84aqoC/DgSH4x+Pby1EUnfd8=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		HGxTiJLbXo+vDgTYyAKOZFIqIlA=
+		piYylxS/ANCq2eoSwKGzGU2iGU8=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		GXucW9zjABvmydwfNp5YpgceIJo=
+		m/p84aqoC/DgSH4x+Pby1EUnfd8=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Os0V8wgCBIiwDlCHVx4IAb7Imxo=
+		4EQgM4Ncn6v3dqrXwwFkEIKEusQ=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		vMHb3VqZ1gc4L+jGwHSbngNsu4I=
+		Ona8T6xg1z5A9wcls03bTYT962w=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		l1ccN7/QSMwl8YC/c4zqHEEoC2w=
+		FfvzaunMSglS2aIuzu+b3CJTxoU=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		n5HxBnBE1/2EjKYFL+JB9utj7OI=
+		rRUWManZUD6N/UkpiW17+KvsaxI=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		l1ccN7/QSMwl8YC/c4zqHEEoC2w=
+		FfvzaunMSglS2aIuzu+b3CJTxoU=
 		</data>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4/Kwi+/qTLr6j1oz4AF8YJ5cYi4=
+		YRj/yItyS1sRN5rSYovowezM4l8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		8YOKZ/0RC+MosLmUr/FiSjif8kY=
+		rIASdJTkCRoXMwdKdHXfvU4XeSQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qWLvVbr/i7ryvXtIQFzzU24ljaq45z+jRzTH9M0Ime0=
+			OyG+h6+QdLLRNsvkFLz+HRLMsvO31zoFLxOfqnoqF/c=
 			</data>
 		</dict>
 		<key>Headers/TruvSDK.h</key>
@@ -81,77 +81,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7W5N+rha6/JtjJ/o5oxyzUQZzghFwjiOr6C3kjU63Bw=
+			E9f0OLH1qtHyDv1a3vzzjv5kZHEafWsMxPIzv6d/lpw=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wO5D0SjMpKXMRjA/HkK2WCUnOAO0ZpLVE+fqzlwaOwI=
+			M6hjxhZ7NB5Qgs6O9pNcBbf7uFsDFShNbilKfE4dEPw=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y7NRH+bQheofjrdoogl+SwFGOxx8L1sDYDl27bPVaHQ=
+			p2xIO/IJeYZK2BhJvgKvvfiCvD9bwLC7cfqpGAGSKO8=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wO5D0SjMpKXMRjA/HkK2WCUnOAO0ZpLVE+fqzlwaOwI=
+			M6hjxhZ7NB5Qgs6O9pNcBbf7uFsDFShNbilKfE4dEPw=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zAqd2PD0+hPBywWTPVFut763/bKAPASDPo64YSYJyv8=
+			2FRPQxEJbI+z4PXuHvpRM1lg3I0UnVcd4v8+w/Y4Gu0=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7W5N+rha6/JtjJ/o5oxyzUQZzghFwjiOr6C3kjU63Bw=
+			E9f0OLH1qtHyDv1a3vzzjv5kZHEafWsMxPIzv6d/lpw=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HSPcfhp84if115H2SZMboN1DiIMs7PbMQhQThqP5MEw=
+			OwlGEAsMoPBZYTPzXOMtceiLR+0jZQV4/G0NMvV9u/w=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zKUGD1mKExsNylumHClcwQz1ie2Wcn8JVlat7DBYkDo=
+			HsPSkEaDBXcdW7jweak4JCjXwW71T850/DdsE2x2UZU=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HSPcfhp84if115H2SZMboN1DiIMs7PbMQhQThqP5MEw=
+			OwlGEAsMoPBZYTPzXOMtceiLR+0jZQV4/G0NMvV9u/w=
 			</data>
 		</dict>
 		<key>Modules/TruvSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i1Ft5aGcESEjQs4QsNv0B7SjqihMKtzaTdQLRZEv1Go=
+			bxDqYcgt4f2fvRsLVCJ1G3ZwbLKFk8zzPHD5qaAf2Xg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fgjUx1eJFqEBqMzOMO15df1Eqf5AeIiUSobCxraejic=
+			suY6AsJc8iUZX9z8NfUo1mbRcC6b8uCbRiY2gOOlETc=
 			</data>
 		</dict>
 	</dict>
