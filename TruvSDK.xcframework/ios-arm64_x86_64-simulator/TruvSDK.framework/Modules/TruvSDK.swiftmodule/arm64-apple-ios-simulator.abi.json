@@ -666,17 +666,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -881,7 +881,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(loginInfo:onLogin:analyticsConfig:)",
+            "printedName": "init(loginInfo:onLogin:analyticsConfig:isDebug:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -926,16 +926,24 @@
                   }
                 ],
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7TruvSDK21LoginControllerBridgeV9loginInfo02onC015analyticsConfigAcA0A19ProviderAuthDetailsV_yAA0C6ResultVcAA09AnalyticsJ0VSgtcfc",
-            "mangledName": "$s7TruvSDK21LoginControllerBridgeV9loginInfo02onC015analyticsConfigAcA0A19ProviderAuthDetailsV_yAA0C6ResultVcAA09AnalyticsJ0VSgtcfc",
+            "usr": "s:7TruvSDK21LoginControllerBridgeV9loginInfo02onC015analyticsConfig7isDebugAcA0A19ProviderAuthDetailsV_yAA0C6ResultVcAA09AnalyticsJ0VSgSbtcfc",
+            "mangledName": "$s7TruvSDK21LoginControllerBridgeV9loginInfo02onC015analyticsConfig7isDebugAcA0A19ProviderAuthDetailsV_yAA0C6ResultVcAA09AnalyticsJ0VSgSbtcfc",
             "moduleName": "TruvSDK",
             "declAttributes": [
               "Preconcurrency",
               "Custom",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           },
@@ -1424,13 +1432,6 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Decodable",
                 "printedName": "Decodable",
                 "usr": "s:Se",
@@ -1442,6 +1443,13 @@
                 "printedName": "Encodable",
                 "usr": "s:SE",
                 "mangledName": "$sSE"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               }
             ]
           },
@@ -1514,13 +1522,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -1532,6 +1533,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -2029,6 +2037,7 @@
                     "usr": "s:7TruvSDK24ExternalLoginDebugConfigV"
                   }
                 ],
+                "hasDefaultArg": true,
                 "usr": "s:Sq"
               }
             ],
@@ -2119,13 +2128,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -2137,6 +2139,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -2316,13 +2325,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -2334,6 +2336,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -2661,13 +2670,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -2679,6 +2681,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3196,13 +3205,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -3214,6 +3216,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3243,6 +3252,753 @@
         "declAttributes": [
           "Preconcurrency"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvMaestroResult",
+        "printedName": "TruvMaestroResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "finished",
+            "printedName": "finished",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvSDK.TruvMaestroResult.Type) -> TruvSDK.TruvMaestroResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvMaestroResult",
+                    "printedName": "TruvSDK.TruvMaestroResult",
+                    "usr": "s:7TruvSDK0A13MaestroResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvSDK.TruvMaestroResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvMaestroResult",
+                        "printedName": "TruvSDK.TruvMaestroResult",
+                        "usr": "s:7TruvSDK0A13MaestroResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7TruvSDK0A13MaestroResultO8finishedyA2CmF",
+            "mangledName": "$s7TruvSDK0A13MaestroResultO8finishedyA2CmF",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cancelled",
+            "printedName": "cancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvSDK.TruvMaestroResult.Type) -> TruvSDK.TruvMaestroResult",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvMaestroResult",
+                    "printedName": "TruvSDK.TruvMaestroResult",
+                    "usr": "s:7TruvSDK0A13MaestroResultO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvSDK.TruvMaestroResult.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvMaestroResult",
+                        "printedName": "TruvSDK.TruvMaestroResult",
+                        "usr": "s:7TruvSDK0A13MaestroResultO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7TruvSDK0A13MaestroResultO9cancelledyA2CmF",
+            "mangledName": "$s7TruvSDK0A13MaestroResultO9cancelledyA2CmF",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK0A13MaestroResultO9hashValueSivp",
+            "mangledName": "$s7TruvSDK0A13MaestroResultO9hashValueSivp",
+            "moduleName": "TruvSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK0A13MaestroResultO9hashValueSivg",
+                "mangledName": "$s7TruvSDK0A13MaestroResultO9hashValueSivg",
+                "moduleName": "TruvSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A13MaestroResultO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s7TruvSDK0A13MaestroResultO4hash4intoys6HasherVz_tF",
+            "moduleName": "TruvSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroResult",
+                "printedName": "TruvSDK.TruvMaestroResult",
+                "usr": "s:7TruvSDK0A13MaestroResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroResult",
+                "printedName": "TruvSDK.TruvMaestroResult",
+                "usr": "s:7TruvSDK0A13MaestroResultO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A13MaestroResultO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7TruvSDK0A13MaestroResultO2eeoiySbAC_ACtFZ",
+            "moduleName": "TruvSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7TruvSDK0A13MaestroResultO",
+        "mangledName": "$s7TruvSDK0A13MaestroResultO",
+        "moduleName": "TruvSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvMaestroLaunch",
+        "printedName": "TruvMaestroLaunch",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "clientApp",
+            "printedName": "clientApp",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvSDK.TruvMaestroLaunch.Type) -> TruvSDK.TruvMaestroLaunch",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvMaestroLaunch",
+                    "printedName": "TruvSDK.TruvMaestroLaunch",
+                    "usr": "s:7TruvSDK0A13MaestroLaunchO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvSDK.TruvMaestroLaunch.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvMaestroLaunch",
+                        "printedName": "TruvSDK.TruvMaestroLaunch",
+                        "usr": "s:7TruvSDK0A13MaestroLaunchO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7TruvSDK0A13MaestroLaunchO9clientAppyA2CmF",
+            "mangledName": "$s7TruvSDK0A13MaestroLaunchO9clientAppyA2CmF",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "publicApp",
+            "printedName": "publicApp",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvSDK.TruvMaestroLaunch.Type) -> TruvSDK.TruvMaestroLaunch",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvMaestroLaunch",
+                    "printedName": "TruvSDK.TruvMaestroLaunch",
+                    "usr": "s:7TruvSDK0A13MaestroLaunchO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvSDK.TruvMaestroLaunch.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvMaestroLaunch",
+                        "printedName": "TruvSDK.TruvMaestroLaunch",
+                        "usr": "s:7TruvSDK0A13MaestroLaunchO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:7TruvSDK0A13MaestroLaunchO9publicAppyA2CmF",
+            "mangledName": "$s7TruvSDK0A13MaestroLaunchO9publicAppyA2CmF",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroLaunch",
+                "printedName": "TruvSDK.TruvMaestroLaunch",
+                "usr": "s:7TruvSDK0A13MaestroLaunchO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroLaunch",
+                "printedName": "TruvSDK.TruvMaestroLaunch",
+                "usr": "s:7TruvSDK0A13MaestroLaunchO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A13MaestroLaunchO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7TruvSDK0A13MaestroLaunchO2eeoiySbAC_ACtFZ",
+            "moduleName": "TruvSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK0A13MaestroLaunchO9hashValueSivp",
+            "mangledName": "$s7TruvSDK0A13MaestroLaunchO9hashValueSivp",
+            "moduleName": "TruvSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK0A13MaestroLaunchO9hashValueSivg",
+                "mangledName": "$s7TruvSDK0A13MaestroLaunchO9hashValueSivg",
+                "moduleName": "TruvSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A13MaestroLaunchO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s7TruvSDK0A13MaestroLaunchO4hash4intoys6HasherVz_tF",
+            "moduleName": "TruvSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7TruvSDK0A13MaestroLaunchO",
+        "mangledName": "$s7TruvSDK0A13MaestroLaunchO",
+        "moduleName": "TruvSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvMaestro",
+        "printedName": "TruvMaestro",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sdkVersion",
+            "printedName": "sdkVersion",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK0A7MaestroO10sdkVersionSSvpZ",
+            "mangledName": "$s7TruvSDK0A7MaestroO10sdkVersionSSvpZ",
+            "moduleName": "TruvSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK0A7MaestroO10sdkVersionSSvgZ",
+                "mangledName": "$s7TruvSDK0A7MaestroO10sdkVersionSSvgZ",
+                "moduleName": "TruvSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "present",
+            "printedName": "present(url:analyticsConfig:launch:platform:isDebug:onFinish:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroFlow",
+                "printedName": "TruvSDK.TruvMaestroFlow",
+                "usr": "s:7TruvSDK0A11MaestroFlowC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AnalyticsConfig",
+                "printedName": "TruvSDK.AnalyticsConfig",
+                "usr": "s:7TruvSDK15AnalyticsConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvMaestroLaunch",
+                "printedName": "TruvSDK.TruvMaestroLaunch",
+                "usr": "s:7TruvSDK0A13MaestroLaunchO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvPlatform",
+                "printedName": "TruvSDK.TruvPlatform",
+                "usr": "s:7TruvSDK0A8PlatformO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvSDK.TruvMaestroResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvMaestroResult",
+                    "printedName": "TruvSDK.TruvMaestroResult",
+                    "usr": "s:7TruvSDK0A13MaestroResultO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A7MaestroO7present3url15analyticsConfig6launch8platform7isDebug8onFinishAA0aC4FlowC10Foundation3URLV_AA09AnalyticsG0VAA0aC6LaunchOAA0A8PlatformOSbyAA0aC6ResultOctFZ",
+            "mangledName": "$s7TruvSDK0A7MaestroO7present3url15analyticsConfig6launch8platform7isDebug8onFinishAA0aC4FlowC10Foundation3URLV_AA09AnalyticsG0VAA0aC6LaunchOAA0A8PlatformOSbyAA0aC6ResultOctFZ",
+            "moduleName": "TruvSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:7TruvSDK0A7MaestroO",
+        "mangledName": "$s7TruvSDK0A7MaestroO",
+        "moduleName": "TruvSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvMaestroFlow",
+        "printedName": "TruvMaestroFlow",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "close",
+            "printedName": "close(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7TruvSDK0A11MaestroFlowC5close10completionyyyc_tF",
+            "mangledName": "$s7TruvSDK0A11MaestroFlowC5close10completionyyyc_tF",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "Final",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7TruvSDK0A11MaestroFlowC",
+        "mangledName": "$s7TruvSDK0A11MaestroFlowC",
+        "moduleName": "TruvSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "Custom"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
       },
       {
         "kind": "Import",
@@ -3376,13 +4132,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -3394,6 +4143,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3490,38 +4246,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -3532,17 +4260,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -3553,10 +4281,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -3571,8 +4320,22 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
       },
       {
         "kind": "TypeDecl",
@@ -3736,7 +4499,8 @@
         "mangledName": "$s7TruvSDK0A8PlatformO",
         "moduleName": "TruvSDK",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -4025,17 +4789,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Equatable",
                 "printedName": "Equatable",
                 "usr": "s:SQ",
                 "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               },
               {
                 "kind": "Conformance",
@@ -4363,17 +5127,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Equatable",
                 "printedName": "Equatable",
                 "usr": "s:SQ",
                 "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               },
               {
                 "kind": "Conformance",
@@ -4489,13 +5253,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -4507,6 +5264,13 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -4645,38 +5409,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -4687,17 +5423,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -4708,10 +5444,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -4726,6 +5483,13 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       },
@@ -4845,38 +5609,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -4887,17 +5623,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -4908,10 +5644,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -4926,6 +5683,13 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       },
@@ -5261,17 +6025,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -5505,38 +6269,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -5547,17 +6283,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -5568,17 +6304,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
           },
           {
             "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -5593,6 +6343,20 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       },
@@ -5706,38 +6470,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -5748,17 +6484,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -5769,17 +6505,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
           },
           {
             "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -5794,6 +6544,20 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       },
@@ -6774,13 +7538,6 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Decodable",
                 "printedName": "Decodable",
                 "usr": "s:Se",
@@ -6792,6 +7549,13 @@
                 "printedName": "Encodable",
                 "usr": "s:SE",
                 "mangledName": "$sSE"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               }
             ]
           },
@@ -7409,17 +8173,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Equatable",
                 "printedName": "Equatable",
                 "usr": "s:SQ",
                 "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               },
               {
                 "kind": "Conformance",
@@ -7710,17 +8474,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Equatable",
                 "printedName": "Equatable",
                 "usr": "s:SQ",
                 "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               },
               {
                 "kind": "Conformance",
@@ -7836,13 +8600,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -7854,7 +8611,24 @@
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -7894,50 +8668,6 @@
         "children": [
           {
             "kind": "Var",
-            "name": "platform",
-            "printedName": "platform",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:7TruvSDK24ExternalLoginDebugConfigV8platformSSvp",
-            "mangledName": "$s7TruvSDK24ExternalLoginDebugConfigV8platformSSvp",
-            "moduleName": "TruvSDK",
-            "declAttributes": [
-              "HasStorage",
-              "AccessControl"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:7TruvSDK24ExternalLoginDebugConfigV8platformSSvg",
-                "mangledName": "$s7TruvSDK24ExternalLoginDebugConfigV8platformSSvg",
-                "moduleName": "TruvSDK",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "secondScreenshotDelayMs",
             "printedName": "secondScreenshotDelayMs",
             "children": [
@@ -7974,6 +8704,50 @@
                 "declKind": "Accessor",
                 "usr": "s:7TruvSDK24ExternalLoginDebugConfigV23secondScreenshotDelayMsSivg",
                 "mangledName": "$s7TruvSDK24ExternalLoginDebugConfigV23secondScreenshotDelayMsSivg",
+                "moduleName": "TruvSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "suppressScreenshots",
+            "printedName": "suppressScreenshots",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK24ExternalLoginDebugConfigV19suppressScreenshotsSbvp",
+            "mangledName": "$s7TruvSDK24ExternalLoginDebugConfigV19suppressScreenshotsSbvp",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK24ExternalLoginDebugConfigV19suppressScreenshotsSbvg",
+                "mangledName": "$s7TruvSDK24ExternalLoginDebugConfigV19suppressScreenshotsSbvg",
                 "moduleName": "TruvSDK",
                 "implicit": true,
                 "accessorKind": "get"
@@ -8102,13 +8876,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -8120,6 +8887,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -8729,17 +9503,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -8853,38 +9627,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -8895,17 +9641,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -8916,17 +9662,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
           },
           {
             "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -8941,43 +9701,22 @@
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "TruvSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "TruvSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "WebKit",
-        "printedName": "WebKit",
-        "declKind": "Import",
-        "moduleName": "TruvSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "TruvSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "WebKit",
-        "printedName": "WebKit",
-        "declKind": "Import",
-        "moduleName": "TruvSDK"
       },
       {
         "kind": "TypeDecl",
@@ -9264,17 +10003,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -9318,6 +10057,41 @@
         "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UniformTypeIdentifiers",
+        "printedName": "UniformTypeIdentifiers",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
         "declKind": "Import",
         "moduleName": "TruvSDK"
       },
@@ -9603,17 +10377,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -9823,7 +10597,8 @@
             "moduleName": "TruvSDK",
             "declAttributes": [
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -9894,9 +10669,183 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "additionalInfo",
+            "printedName": "additionalInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK0A9SDKConfigV14additionalInfoSDySSypGSgvp",
+            "mangledName": "$s7TruvSDK0A9SDKConfigV14additionalInfoSDySSypGSgvp",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String : Any]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Dictionary",
+                        "printedName": "[Swift.String : Any]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProtocolComposition",
+                            "printedName": "Any"
+                          }
+                        ],
+                        "usr": "s:SD"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK0A9SDKConfigV14additionalInfoSDySSypGSgvg",
+                "mangledName": "$s7TruvSDK0A9SDKConfigV14additionalInfoSDySSypGSgvg",
+                "moduleName": "TruvSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "platformInfo",
+            "printedName": "platformInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7TruvSDK0A9SDKConfigV12platformInfoSDySSypGSgvp",
+            "mangledName": "$s7TruvSDK0A9SDKConfigV12platformInfoSDySSypGSgvp",
+            "moduleName": "TruvSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String : Any]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Dictionary",
+                        "printedName": "[Swift.String : Any]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProtocolComposition",
+                            "printedName": "Any"
+                          }
+                        ],
+                        "usr": "s:SD"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7TruvSDK0A9SDKConfigV12platformInfoSDySSypGSgvg",
+                "mangledName": "$s7TruvSDK0A9SDKConfigV12platformInfoSDySSypGSgvg",
+                "moduleName": "TruvSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(cdnURL:apiURL:orderURL:orderEnvironment:isDebug:platform:)",
+            "printedName": "init(cdnURL:apiURL:orderURL:orderEnvironment:isDebug:platform:additionalInfo:platformInfo:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -9945,11 +10894,67 @@
                 "printedName": "TruvSDK.TruvPlatform",
                 "hasDefaultArg": true,
                 "usr": "s:7TruvSDK0A8PlatformO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:7TruvSDK0A9SDKConfigV6cdnURL03apiE005orderE00G11Environment7isDebug8platformACSS_S3SSbAA0A8PlatformOtcfc",
-            "mangledName": "$s7TruvSDK0A9SDKConfigV6cdnURL03apiE005orderE00G11Environment7isDebug8platformACSS_S3SSbAA0A8PlatformOtcfc",
+            "usr": "s:7TruvSDK0A9SDKConfigV6cdnURL03apiE005orderE00G11Environment7isDebug8platform14additionalInfo0kM0ACSS_S3SSbAA0A8PlatformOSDySSypGSgAOtcfc",
+            "mangledName": "$s7TruvSDK0A9SDKConfigV6cdnURL03apiE005orderE00G11Environment7isDebug8platform14additionalInfo0kM0ACSS_S3SSbAA0A8PlatformOSDySSypGSgAOtcfc",
             "moduleName": "TruvSDK",
             "declAttributes": [
               "AccessControl"
@@ -10309,17 +11314,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -10417,38 +11422,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
           },
           {
             "kind": "Conformance",
@@ -10459,17 +11436,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
@@ -10480,17 +11457,31 @@
           },
           {
             "kind": "Conformance",
-            "name": "UITraitChangeObservable",
-            "printedName": "UITraitChangeObservable",
-            "usr": "s:5UIKit23UITraitChangeObservableP",
-            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
           },
           {
             "kind": "Conformance",
-            "name": "__DefaultCustomPlaygroundQuickLookable",
-            "printedName": "__DefaultCustomPlaygroundQuickLookable",
-            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
-            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
           },
           {
             "kind": "Conformance",
@@ -10501,10 +11492,24 @@
           },
           {
             "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "SendableMetatype",
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
           }
         ]
       }
@@ -10513,1113 +11518,1197 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/ImageAnalyzer.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/ImageAnalyzer.swift",
       "kind": "FloatLiteral",
       "offset": 495,
       "length": 4,
       "value": "10.0"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/ImageAnalyzer.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/ImageAnalyzer.swift",
       "kind": "IntegerLiteral",
       "offset": 625,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/TruvScriptJsRuntimeErrorHandler.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/TruvScriptJsRuntimeErrorHandler.swift",
       "kind": "StringLiteral",
       "offset": 238,
       "length": 11,
       "value": "\"sendError\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "Array",
-      "offset": 180,
+      "offset": 139,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 380,
+      "offset": 339,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 733,
+      "offset": 691,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 784,
+      "offset": 742,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 988,
+      "offset": 946,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1159,
+      "offset": 1117,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1221,
+      "offset": 1179,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1678,
+      "offset": 1636,
       "length": 10,
       "value": "\"callback\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1756,
+      "offset": 1714,
       "length": 16,
       "value": "\"analyticsTrack\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1871,
+      "offset": 1829,
       "length": 18,
       "value": "\"External Webview\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2190,
+      "offset": 2148,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginWebViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Login\/LoginControllerBridge.swift",
       "kind": "BooleanLiteral",
-      "offset": 2300,
-      "length": 4,
-      "value": "true"
+      "offset": 812,
+      "length": 5,
+      "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSuccessPayload.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSuccessPayload.swift",
       "kind": "StringLiteral",
       "offset": 329,
       "length": 9,
       "value": "\"task_id\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSuccessPayload.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSuccessPayload.swift",
       "kind": "StringLiteral",
       "offset": 466,
       "length": 14,
       "value": "\"public_token\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
       "offset": 204,
       "length": 13,
       "value": "\"page_loaded\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
       "offset": 246,
       "length": 19,
       "value": "\"second_screenshot\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
       "offset": 290,
       "length": 15,
       "value": "\"loading_error\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
       "offset": 333,
       "length": 18,
       "value": "\"dialog_dismissed\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "Array",
-      "offset": 1129,
+      "offset": 1121,
       "length": 17,
       "value": "[500, 1000, 2000]"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "FloatLiteral",
-      "offset": 4653,
+      "offset": 5643,
       "length": 6,
       "value": "1000.0"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 4950,
+      "offset": 5940,
       "length": 46,
       "value": "\"ExternalLoginWebViewDebug: captureScreenshot\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5004,
+      "offset": 5994,
       "length": 49,
       "value": "\"webView is nil for trigger: \""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5052,
+      "offset": 6042,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5199,
+      "offset": 6189,
       "length": 46,
       "value": "\"ExternalLoginWebViewDebug: captureScreenshot\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5253,
+      "offset": 6243,
       "length": 49,
       "value": "\"capture failed for trigger: \""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5301,
+      "offset": 6291,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5460,
+      "offset": 6450,
       "length": 38,
       "value": "\"[debug] External Webview: screenshot\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5538,
+      "offset": 6528,
       "length": 9,
       "value": "\"trigger\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5583,
+      "offset": 6573,
       "length": 5,
       "value": "\"url\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5611,
+      "offset": 6601,
       "length": 7,
       "value": "\"image\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Handlers\/ExternalLoginWebViewDebug.swift",
       "kind": "StringLiteral",
-      "offset": 5650,
+      "offset": 6640,
       "length": 13,
       "value": "\"provider_id\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Extensions\/UIView+Screenshot.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Extensions\/UIView+Screenshot.swift",
       "kind": "FloatLiteral",
       "offset": 179,
       "length": 3,
       "value": "0.3"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 345,
+      "offset": 303,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 396,
+      "offset": 354,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 600,
+      "offset": 558,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 785,
+      "offset": 743,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1118,
+      "offset": 1076,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/OAuth\/OAuthViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroExternalWebViewSettings.swift",
       "kind": "BooleanLiteral",
-      "offset": 1186,
+      "offset": 330,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroExternalWebViewSettings.swift",
+      "kind": "BooleanLiteral",
+      "offset": 374,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroExternalWebViewSettings.swift",
+      "kind": "BooleanLiteral",
+      "offset": 450,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 193,
-      "length": 30,
-      "value": "\"ios:\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 222,
-      "length": 1,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 264,
-      "length": 21,
-      "value": "\"\/oauth-success.html\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
-      "kind": "StringLiteral",
-      "offset": 339,
-      "length": 137,
-      "value": "\"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.2 Mobile\/15E148 Safari\/604.1\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 195,
-      "length": 12,
-      "value": "\"LINK_ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 282,
-      "length": 12,
-      "value": "\"LINK_ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 322,
-      "length": 13,
-      "value": "\"UNAVAILABLE\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 360,
-      "length": 11,
-      "value": "\"MFA_ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 398,
-      "length": 13,
-      "value": "\"LOGIN_ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 433,
-      "length": 7,
-      "value": "\"ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 517,
-      "length": 12,
-      "value": "\"error_type\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 550,
-      "length": 12,
-      "value": "\"error_code\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
-      "kind": "StringLiteral",
-      "offset": 586,
-      "length": 15,
-      "value": "\"error_message\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 395,
+      "offset": 239,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1374,
-      "length": 8,
-      "value": "\"legacy\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 1401,
-      "length": 8,
-      "value": "\"safari\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 1429,
-      "length": 9,
-      "value": "\"session\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 1559,
-      "length": 10,
-      "value": "\"disabled\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 1584,
-      "length": 4,
-      "value": "\"v1\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 98,
-      "length": 2,
-      "value": "21"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 101,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 113,
-      "length": 2,
-      "value": "27"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 116,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 127,
-      "length": 2,
-      "value": "40"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 130,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 142,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 217,
-      "length": 3,
-      "value": "135"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 221,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 233,
-      "length": 3,
-      "value": "138"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 237,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 248,
-      "length": 3,
-      "value": "146"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 252,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 264,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 331,
-      "length": 2,
-      "value": "28"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 334,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 346,
-      "length": 3,
-      "value": "143"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 350,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 361,
-      "length": 2,
-      "value": "96"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 364,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 376,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 442,
-      "length": 2,
-      "value": "44"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 445,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 457,
-      "length": 3,
-      "value": "100"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 461,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 472,
-      "length": 3,
-      "value": "227"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 476,
-      "length": 3,
-      "value": "256"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
-      "kind": "IntegerLiteral",
-      "offset": 488,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 378,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 650,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 683,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 760,
-      "length": 14,
-      "value": "\"bridge_token\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 806,
-      "length": 14,
-      "value": "\"product_type\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 849,
-      "length": 11,
-      "value": "\"view_name\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 918,
-      "length": 14,
-      "value": "\"public_token\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 959,
-      "length": 9,
-      "value": "\"task_id\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 999,
-      "length": 13,
-      "value": "\"provider_id\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1140,
-      "length": 13,
-      "value": "\"data_source\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1181,
-      "length": 10,
-      "value": "\"doc_type\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1304,
-      "length": 12,
-      "value": "\"event_type\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1389,
-      "length": 6,
-      "value": "\"LOAD\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1416,
-      "length": 6,
-      "value": "\"OPEN\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1449,
-      "length": 13,
-      "value": "\"SCREEN_VIEW\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1495,
-      "length": 19,
-      "value": "\"EMPLOYER_SELECTED\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1542,
-      "length": 14,
-      "value": "\"LINK_CREATED\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1586,
-      "length": 16,
-      "value": "\"LOGIN_COMPLETE\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1626,
-      "length": 9,
-      "value": "\"SUCCESS\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1657,
-      "length": 7,
-      "value": "\"ERROR\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1699,
-      "length": 21,
-      "value": "\"UNSUPPORTED_BROWSER\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1742,
-      "length": 7,
-      "value": "\"CLOSE\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1775,
-      "length": 12,
-      "value": "\"MANUAL_DDS\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1821,
-      "length": 20,
-      "value": "\"DOCUMENTS_UPLOADED\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1873,
-      "length": 19,
-      "value": "\"DOC_UPLOAD_OPENED\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1920,
-      "length": 14,
-      "value": "\"OAUTH_OPENED\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 2025,
-      "length": 15,
-      "value": "\"EXTERNAL_FLOW\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 2065,
-      "length": 10,
-      "value": "\"DOWNLOAD\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 2097,
-      "length": 7,
-      "value": "\"EMAIL\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 2126,
-      "length": 7,
-      "value": "\"SHARE\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "Dictionary",
-      "offset": 353,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "Dictionary",
-      "offset": 524,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "Dictionary",
-      "offset": 708,
-      "length": 3,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "StringLiteral",
-      "offset": 1089,
-      "length": 11,
-      "value": "\"<not set>\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1148,
-      "length": 3,
-      "value": "100"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1154,
-      "length": 4,
-      "value": "1024"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1222,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1259,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 399,
-      "length": 28,
-      "value": "\"second_screenshot_delay_ms\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 462,
-      "length": 22,
-      "value": "\"throttle_interval_ms\""
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 281,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 623,
+      "offset": 581,
       "length": 9,
       "value": "\"maestro\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 774,
+      "offset": 732,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "StringLiteral",
-      "offset": 1131,
+      "offset": 856,
       "length": 18,
       "value": "\"toMaestroChannel\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1291,
+      "offset": 1132,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1721,
+      "offset": 1505,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2632,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
+      "kind": "Dictionary",
+      "offset": 2897,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewController.swift",
       "kind": "StringLiteral",
-      "offset": 5281,
+      "offset": 6288,
       "length": 6,
       "value": "\"init\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/UrlEventNavigationDelegate.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/MaestroViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 523,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/TruvMaestro.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1278,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/UrlEventNavigationDelegate.swift",
       "kind": "StringLiteral",
       "offset": 153,
       "length": 31,
       "value": "\"ios:decidePolicyFor:mainFrame\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/UrlEventNavigationDelegate.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/UrlEventNavigationDelegate.swift",
       "kind": "StringLiteral",
       "offset": 210,
       "length": 15,
       "value": "\"ios:didCommit\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
-      "kind": "StringLiteral",
-      "offset": 272,
-      "length": 22,
-      "value": "\"https:\/\/cdn.truv.com\""
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Flow\/Maestro\/UrlEventNavigationDelegate.swift",
+      "kind": "Array",
+      "offset": 522,
+      "length": 2,
+      "value": "[]"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 321,
-      "length": 23,
-      "value": "\"https:\/\/prod.truv.com\""
+      "offset": 193,
+      "length": 30,
+      "value": "\"ios:\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 373,
+      "offset": 222,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
+      "kind": "StringLiteral",
+      "offset": 264,
       "length": 21,
-      "value": "\"https:\/\/my.truv.com\""
+      "value": "\"\/oauth-success.html\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 431,
-      "length": 12,
-      "value": "\"mobile-sdk\""
+      "offset": 339,
+      "length": 137,
+      "value": "\"Mozilla\/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit\/605.1.15 (KHTML, like Gecko) Version\/26.2 Mobile\/15E148 Safari\/604.1\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 195,
+      "length": 12,
+      "value": "\"LINK_ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 282,
+      "length": 12,
+      "value": "\"LINK_ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 322,
+      "length": 13,
+      "value": "\"UNAVAILABLE\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 360,
+      "length": 11,
+      "value": "\"MFA_ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 398,
+      "length": 13,
+      "value": "\"LOGIN_ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 433,
+      "length": 7,
+      "value": "\"ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 517,
+      "length": 12,
+      "value": "\"error_type\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 550,
+      "length": 12,
+      "value": "\"error_code\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvError.swift",
+      "kind": "StringLiteral",
+      "offset": 586,
+      "length": 15,
+      "value": "\"error_message\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseController.swift",
       "kind": "BooleanLiteral",
-      "offset": 469,
+      "offset": 395,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1374,
+      "length": 8,
+      "value": "\"legacy\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1401,
+      "length": 8,
+      "value": "\"safari\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1429,
+      "length": 9,
+      "value": "\"session\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1559,
+      "length": 10,
+      "value": "\"disabled\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/MobileConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1584,
+      "length": 4,
+      "value": "\"v1\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 98,
+      "length": 2,
+      "value": "21"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 101,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 113,
+      "length": 2,
+      "value": "27"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 116,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 127,
+      "length": 2,
+      "value": "40"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 130,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 142,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 217,
+      "length": 3,
+      "value": "135"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 221,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 233,
+      "length": 3,
+      "value": "138"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 237,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 248,
+      "length": 3,
+      "value": "146"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 252,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 264,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 331,
+      "length": 2,
+      "value": "28"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 334,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 346,
+      "length": 3,
+      "value": "143"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 350,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 361,
+      "length": 2,
+      "value": "96"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 364,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 376,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 442,
+      "length": 2,
+      "value": "44"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 445,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 457,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 461,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 472,
+      "length": 3,
+      "value": "227"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 476,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/Colors.swift",
+      "kind": "IntegerLiteral",
+      "offset": 488,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 378,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 650,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Main\/TruvBaseView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 683,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 760,
+      "length": 14,
+      "value": "\"bridge_token\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 806,
+      "length": 14,
+      "value": "\"product_type\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 849,
+      "length": 11,
+      "value": "\"view_name\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 918,
+      "length": 14,
+      "value": "\"public_token\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 959,
+      "length": 9,
+      "value": "\"task_id\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 999,
+      "length": 13,
+      "value": "\"provider_id\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1140,
+      "length": 13,
+      "value": "\"data_source\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1181,
+      "length": 10,
+      "value": "\"doc_type\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1304,
+      "length": 12,
+      "value": "\"event_type\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1389,
+      "length": 6,
+      "value": "\"LOAD\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1416,
+      "length": 6,
+      "value": "\"OPEN\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1449,
+      "length": 13,
+      "value": "\"SCREEN_VIEW\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1495,
+      "length": 19,
+      "value": "\"EMPLOYER_SELECTED\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1542,
+      "length": 14,
+      "value": "\"LINK_CREATED\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1586,
+      "length": 16,
+      "value": "\"LOGIN_COMPLETE\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1626,
+      "length": 9,
+      "value": "\"SUCCESS\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1657,
+      "length": 7,
+      "value": "\"ERROR\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1699,
+      "length": 21,
+      "value": "\"UNSUPPORTED_BROWSER\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1742,
+      "length": 7,
+      "value": "\"CLOSE\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1775,
+      "length": 12,
+      "value": "\"MANUAL_DDS\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1821,
+      "length": 20,
+      "value": "\"DOCUMENTS_UPLOADED\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1873,
+      "length": 19,
+      "value": "\"DOC_UPLOAD_OPENED\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 1920,
+      "length": 14,
+      "value": "\"OAUTH_OPENED\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 2025,
+      "length": 15,
+      "value": "\"EXTERNAL_FLOW\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 2065,
+      "length": 10,
+      "value": "\"DOWNLOAD\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 2097,
+      "length": 7,
+      "value": "\"EMAIL\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 2126,
+      "length": 7,
+      "value": "\"SHARE\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "Dictionary",
+      "offset": 692,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "Dictionary",
+      "offset": 863,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "Dictionary",
+      "offset": 1047,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "StringLiteral",
+      "offset": 1670,
+      "length": 11,
+      "value": "\"<not set>\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1729,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1735,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1803,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Network\/Analytics.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1840,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 237,
+      "length": 4,
+      "value": "5000"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 294,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "IntegerLiteral",
+      "offset": 351,
+      "length": 4,
+      "value": "2000"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1008,
+      "length": 28,
+      "value": "\"second_screenshot_delay_ms\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1072,
+      "length": 22,
+      "value": "\"suppress_screenshots\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/ExternalLoginDebugConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1129,
+      "length": 22,
+      "value": "\"throttle_interval_ms\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Helpers\/SDKEnvironment.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3367,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1004,
+      "length": 22,
+      "value": "\"https:\/\/cdn.truv.com\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1053,
+      "length": 23,
+      "value": "\"https:\/\/prod.truv.com\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1105,
+      "length": 21,
+      "value": "\"https:\/\/my.truv.com\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 1163,
+      "length": 12,
+      "value": "\"mobile-sdk\""
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Models\/TruvSDKConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1201,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "BooleanLiteral",
       "offset": 324,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 470,
       "length": 2,
       "value": "26"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 604,
       "length": 2,
       "value": "01"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 751,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 886,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "BooleanLiteral",
       "offset": 1231,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "BooleanLiteral",
       "offset": 1445,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 1548,
       "length": 2,
       "value": "17"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewErrorLoadingView.swift",
       "kind": "IntegerLiteral",
       "offset": 1607,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "BooleanLiteral",
       "offset": 185,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "StringLiteral",
       "offset": 233,
       "length": 17,
       "value": "\"arrow.clockwise\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "Array",
       "offset": 258,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "StringLiteral",
       "offset": 561,
       "length": 6,
       "value": "\"lock\""
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "IntegerLiteral",
       "offset": 761,
       "length": 2,
       "value": "14"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "BooleanLiteral",
       "offset": 1030,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "IntegerLiteral",
       "offset": 1064,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/alex\/Projects\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
+      "filePath": "\/Users\/aleksei.veselovskii\/Projects\/ios\/ios-sdk-framework\/TruvSDK\/TruvSDK\/Classes\/Subviews\/WebViewHeader.swift",
       "kind": "BooleanLiteral",
       "offset": 1294,
       "length": 5,
